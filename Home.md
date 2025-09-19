@@ -6,10 +6,10 @@ Lead developer: Vu Anh <[anhv.ict91@gmail.com](mailto:anhv.ict91@gmail.com)>
 
 ## Documents
 
+* [Dependencies](https://github.com/undertheseanlp/underthesea/wiki/Dependencies)
 * [The story of Underthesea](https://github.com/undertheseanlp/underthesea/wiki/the-story-of-underthesea)
 * [Developer Guides](https://github.com/undertheseanlp/underthesea/wiki/Developer-Guides)
 * [Features](https://github.com/undertheseanlp/underthesea/wiki/Features)
-* [Dependencies](https://github.com/undertheseanlp/underthesea/wiki/Dependencies)
 * [Stats](https://github.com/undertheseanlp/underthesea/wiki/Stats)
 * [Deep Learning with GPU](deep-learning-with-gpu)
 
